@@ -12,6 +12,10 @@ void Item::setLock()
 {
     return nume;
 };
+[[nodiscard]] std::string Item::getDescription() const
+{
+    return descriere;
+}
 [[nodiscard]] int Item::getQuantity() const
 {
     return quantity;

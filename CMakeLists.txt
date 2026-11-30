@@ -109,6 +109,12 @@ add_executable(${MAIN_EXECUTABLE_NAME}
         Source/Codex.cpp
         Header/CodexState.h
         Source/CodexState.cpp
+        Header/VictoryState.h
+        Source/VictoryState.cpp
+        Header/UiSounds.h
+        Source/UiSounds.cpp
+        Header/CreditsState.h
+        Source/CreditsState.cpp
 )
 
 # NOTE: Add all defined targets (e.g. executables, libraries, etc. )
@@ -125,7 +131,7 @@ set_compiler_flags(RUN_SANITIZERS TRUE TARGET_NAMES ${MAIN_EXECUTABLE_NAME})
 target_include_directories(${MAIN_EXECUTABLE_NAME} SYSTEM PRIVATE ${SFML_SOURCE_DIR}/include)
 target_link_directories(${MAIN_EXECUTABLE_NAME} PRIVATE ${SFML_BINARY_DIR}/lib)
 target_compile_features(${MAIN_EXECUTABLE_NAME} PRIVATE cxx_std_17)
-target_link_libraries(${MAIN_EXECUTABLE_NAME} PRIVATE SFML::Graphics SFML::Window SFML::System Threads::Threads)
+target_link_libraries(${MAIN_EXECUTABLE_NAME} PRIVATE SFML::Graphics SFML::Window SFML::Audio SFML::System Threads::Threads)
 
 if(APPLE)
 elseif(UNIX)
@@ -211,6 +217,6 @@ if(APPLE)
     install(FILES launcher.command DESTINATION ${DESTINATION_DIR})
 endif()
 
-copy_files(FILES tastatura.txt Data_folder/thebusiness.txt Data_folder/entities.txt TARGET_NAME ${MAIN_EXECUTABLE_NAME})
+copy_files(FILES tastatura.txt Data_folder/thebusiness.txt Data_folder/entities.txt Data_folder/credits.txt TARGET_NAME ${MAIN_EXECUTABLE_NAME})
 # copy_files(FILES tastatura.txt config.json DIRECTORY images sounds COPY_TO_DESTINATION TARGET_NAME ${MAIN_EXECUTABLE_NAME})
 copy_files(DIRECTORY Header Source COPY_TO_DESTINATION TARGET_NAME ${MAIN_EXECUTABLE_NAME})

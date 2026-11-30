@@ -5,6 +5,7 @@
 #ifndef OOP_GAMEOVERSTATE_H
 #define OOP_GAMEOVERSTATE_H
 #include "GameState.h"
+#include <SFML/Audio/Music.hpp>
 #include <SFML/Graphics.hpp>
 
 class Game;
@@ -25,6 +26,7 @@ private:
     sf::Text title;
     sf::Text retryText;
     sf::Text quitText;
+    sf::Music defeatSfx;
 
     int menuIndex = 0;
     float inputDelay = 0.4f;

@@ -1,49 +1,104 @@
 The Delinquent|A former thug who used to be part of a small but ruthless group.|6
-Head 50 0
-Torso 200 0
-Left_Arm 45 0
-Right_Arm 45 0
-Left_Leg 55 0
-Right_Leg 55 0
+Head 50 10
+Torso 200 5
+Left_Arm 45 30
+Right_Arm 45 50
+Left_Leg 55 25
+Right_Leg 55 25
 
-The Witch Doctor|He did not go down without a fight but then again he is here and without an arm.|5
-Head 40 0
-Torso 150 0
-Left_Arm 45 0
-Left_Leg 55 0
-Right_Leg 55 0
+The Witch Doctor|An outlandish person with uncommon remedies, careful when you have to trust him.|5
+Head 40 15
+Torso 150 10
+Left_Arm 45 55
+Left_Leg 55 15
+Right_Leg 55 15
 
 HIM|DO NOT TRUST HIM.DO NOT LISTEN TO HIM.HE SEEKS ONLY TO DECEIVE.HE IS NOT YOUR FRIEND.|3
-EYE 100 0
-BODY 300 0
-MEMBERS 150 0
+EYE 100 70
+BODY 300 50
+MEMBERS 150 30
 
-The Void|A entity made of nothings how it is alive it is a mystery|1
-Void 700 0
+The Void|A entity made of nothing how it is alive it's a mystery.|1
+Void 700 75
 
 NULL|01001110 01010101 01001100 01001100 01001110 01010101 01001100 01001100 01001110 01010101 01001100 01001100|14
-LNULL 1414 0
-LNULL 1414 0
-LNULL 1414 0
-LNULL 1414 0
-LNULL 1414 0
-LNULL 1414 0
-LNULL 1414 0
-LNULL 1414 0
-LNULL 1414 0
-LNULL 1414 0
-LNULL 1414 0
-LNULL 1414 0
-LNULL 1414 0
-LNULL 1414 0
+LNULL 1414 14
+LNULL 1414 14
+LNULL 1414 14
+LNULL 1414 14
+LNULL 1414 14
+LNULL 1414 14
+LNULL 1414 14
+LNULL 1414 14
+LNULL 1414 14
+LNULL 1414 14
+LNULL 1414 14
+LNULL 1414 14
+LNULL 1414 14
+LNULL 1414 14
 
-Merc|He is here just for the blood, my kind of guy|6
-Head 30 0
-Torso 300 0
-Left_Arm 50 0
-Right_Arm 50 0
-Left_Leg 60 0
-Right_Leg 60 0
+Merc|He is here just for the blood, my kind of guy.|6
+Head 30 20
+Torso 300 50
+Left_Arm 50 35
+Right_Arm 50 70
+Left_Leg 60 20
+Right_Leg 60 20
+
+The Dummy|A sacrifice gone wrong.|8
+Head 100 30
+Torso 400 70
+Left_Arm 100 25
+Right_Arm 100 25
+Left_Leg 130 15
+Right_Leg 130 15
+Left_??? 250 50
+Right_??? 250 50
+
+The Survivor|A civilian turned hunter, will of a god, body of flesh and blood.|6
+Head 20 5
+Torso 100 15
+Left_Arm 25 20
+Right_Arm 25 20
+Left_Leg 40 10
+Right_Leg 40 10
+
+The Free Man|A hero to some, criminal to others, danger to most.|6
+Head 40 0
+Torso 400 25
+Left_Arm 55 80
+Right_Arm 55 80
+Left_Leg 70 50
+Right_Leg 70 50
+
+Notim Porter|Ĥ̷̛̘̍͊̈́̿̾̎̕e̷̢̛̠͚̙͕̼̺̫̫͚͉͍͉̱̋̈́̚̕͝ă̸̡̛̛̠̺͚͍͇̥̲̜̫̠̓̆̔͂̀̌̇ŗ̴̡̡̳͓̼̳̟̳̤̱̹̤͙͕͐̐͒̀͗͒̈́̑̾̃̎͒̕̕͝t̵̨̠̲̟̙͔̥̝͈̼̥̻͎̗́̿͂̾͂ĥ̵̛̦̜̲́͆̎̋̆͌̔͊͗̌̕͠ ̵̬̯̜̰̐͐̃̀͂͐̑̃̓͜͝ơ̷̧̡͙̮͍̹̦̺̈́̋̅̽͗̿̆͊͑̾̐̐͠f̴̧̧̫̪͖̲̯̦̝̽̋̿̌͌͛̔̇̕͘ ̵̛͔̘̬̰͔̻̏̇̽̒ͅh̸͉̠̝͇̩͙͈͌͐̌͂͐̓̀̀͗̃̐͊͝à̷̢̩̫͕̭͔̣̝̂̊t̵͚͇͍͚͚͚̊̿̂̄͐̅͗̏̀͊͑̚͘ẻ̸͖̙̲̗͚͗̈́̈́͗̕,̷̳̖̹̭̤̣̚ ̴̧̛̥͍̩̰͍̗̬̝̔̅̀̈͊͋͊̀̃͛̚͝͠ͅn̵̨̢̛̝̣̣̺͍̣̲̣̰̹̐͊̈́̐̆̈́̒̎̕͝͝͝o̷͎̞͑̓̏͐͑̐̐̽̓͑̅̏́ţ̷̮̝̯͖͉̬̹̏̔̔̓̕̚̚̚͠ḣ̴̞̮͕̰̲̗̦̯̃̄́́͗̓͝͝i̷̳̩͊̈́̈́̃̏̈̋̌̓́̌̄̚͠͝ņ̵͇̞̩̥̖̝͎͙̬͂͗̎̍͐̀́͆͆̃̈̌̈́̚g̵̛̬͎̰̦̉͑͆͑̕̚͝͝ ̸̧̢͓̲̜̞͇̘̰̹͍̇̓̌͋̈̊̏̌̍̓̔͌̚t̶̨̡̖̮͚̤̙̰͉̮͙̩̬̩͎͌̾̿̔̇̏͘͝o̷̝̼̳̝̣͇͔̙̩̺̓ ̴̧̫̠͎̯̺͈͉̩̞̓͒̓̈́̃͒̂̾̽r̶͇͉̗̳̤̻̈́͆e̵̛̞̺̻̯̩͎͌̒̈̓̆̍̀͝d̸̜̱̹̞͋͒̀̋̾̋͝e̵̢̡̪͓̳͔̻̳͇͌͊̂͑̍̚̕é̵̤̣̻̼̻̞̯̩̘͉̹͙̘̬̏͛͜͝m̵̨̹̪̜̗̲̳̄̅͗͂.|6
+Head 100 50
+Torso 1000 100
+Left_Arm 225 150
+Right_Arm 225 150
+Left_Leg 125 75
+Right_Leg 125 75
+
+The Angel|91:11–12 34:7 6:2–3|9
+Wing 650 150
+Wing 650 150
+Wing 650 150
+Wing 650 150
+Wing 650 150
+Wing 650 150
+Wing 650 150
+Wing 650 150
+Core 2000 150
+
+The Centaur|A strong entity that is attracted to the smell of combat|7
+Head 50 60
+Human_Torso 300 0
+Left_Arm 50 15
+Right_Arm 50 15
+Front_Legs 150 40
+Back_Legs 150 80
+Animal_Torso 600 50
+
 
 Vessel|The lowest of the low. All they can do is wonder and listen to orders.|6
 Head 80 0
@@ -60,11 +115,11 @@ Torso 100 40
 Left_Leg 60 30
 Right_Leg 60 30
 
-Bloated|Those who were gluttonous in the past turn into bloateds tanky slow mind your surroundings.|6
+Bloated|Those who were gluttonous in the past turn into bloateds, tanky, slow, mind your surroundings.|6
 Head 400 0
 Torso 1000 5
 Left_Arm 500 10
-Right_Leg 500 10
+Right_Arm 500 10
 Left_Leg 600 1
 Right_Leg 600 1
 
@@ -78,38 +133,249 @@ Meatball5 50 20
 Meatball6 50 20
 
 Shadow|GOD FORBID|30
-I 100 5
-II 100 5
-III 100 5
-IV 100 5
-V 100 5
-VI 100 5
-VII 100 5
-VIII 100 5
-IX 100 5
-X 100 5
-XI 100 5
-XII 100 5
-XIII 100 5
-XIV 100 5
-XV 100 5
-XVI 100 5
-XVII 100 5
-XVIII 100 5
-XIX 100 5
-XX 100 5
-XXI 100 5
-XXII 100 5
-XXIII 100 5
-XXIV 100 5
-XXV 100 5
-XXVI 100 5
-XXVII 100 5
-XXVIII 100 5
-XXIX 100 5
-XXX 100 5
+I 100 50
+II 100 50
+III 100 50
+IV 100 50
+V 100 50
+VI 100 50
+VII 100 50
+VIII 100 50
+IX 100 50
+X 100 50
+XI 100 50
+XII 100 50
+XIII 100 50
+XIV 100 50
+XV 100 50
+XVI 100 50
+XVII 100 50
+XVIII 100 50
+XIX 100 50
+XX 100 50
+XXI 100 50
+XXII 100 50
+XXIII 100 50
+XXIV 100 50
+XXV 100 50
+XXVI 100 50
+XXVII 100 50
+XXVIII 100 50
+XXIX 100 50
+XXX 100 50
 
-Contraption|It is quite unfortunate the fate of this one|3
+Contraption|It is quite unfortunate the fate of this one.|3
 Top_Contraption 1000 20
 Middle_Contraption 1500 30
 Bottom_Contraption 2000 0
+
+Gang|A group of scavangers, should not be underestimated.|7
+Leader 400 40
+Bandit1 150 30
+Bandit2 300 10
+Bandit3 250 20
+Bandit4 250 20
+Bandit5 700 15
+Bandit6 150 30
+
+Amalgam|The power of many.|9
+??Head?? 1500 25
+???? 200 15
+??Arm?? 750 70
+???? 300 45
+??Stinger?? 400 1000
+???? 500 25
+??Leg?? 1000 55
+???? 100 0
+???? 375 20
+
+One of a Kind|And then there were none.|6
+Head 600 100
+Torso 3000 50
+Left_Arm 1500 75
+Right_Arm 1500 75
+Left_Leg 1000 50
+Right_Leg 1000 50
+
+6D 61 63 68 69 6E 65|54 68 65 20 70 72 6F 67 72 65 73 73 20 6F 66 20 68 75 6D 61 6E 69 74 79 0A|5
+76_69_73_6F_72_0A_0A 350 20
+63_6F_6D_70_6F_6E_65_6E_74_31_0A_0A 600 60
+63_6F_6D_70_6F_6E_65_6E_74_32_0A_0A 600 60
+74_72_61_63_6B_31_0A_0A_0A 1000 40
+74_72_61_63_6B_32_0A_0A_0A 1000 40
+
+Twins|A perfect duo of hunters, if only they weren't corrupted.|12
+Head1 1000 10
+Torso1 2000 20
+Left_Arm1 500 40
+Right_Arm1 500 40
+Left_Leg1 750 30
+Right_Leg1 750 30
+Head2 200 100
+Torso2 400 70
+Left_Arm2 150 125
+Right_Arm2 150 125
+Left_Leg2 250 50
+Right_Leg2 250 50
+
+Purple Dude|The entity behind the slaughter.|6
+Head 500 20
+Torso 1000 30
+Left_Arm 250 60
+Right_Arm 250 60
+Left_Leg 300 25
+Right_Leg 300 25
+
+Traps|A bunch of traps left behind by a lazy hunter.|7
+Beartrap1 50 200
+Beartrap2 50 200
+Tripwire1 200 30
+Tripwire2 200 30
+Spike_pit 1000 60
+Net 500 10
+Net2 500 10
+
+Corruptor|The ones responsible for this mess, show them no mercy.|10
+Head 1000 60
+Left_Membrane 2000 200
+Right_Membrane 2000 200
+Torso 3000 100
+Left_Upper_Arm 1500 150
+Right_Upper_Arm 1500 150
+Left_Lower_Arm 1500 150
+Right_Lower_Arm 1500 150
+Left_Leg 2000 50
+Right_Leg 2000 50
+
+Throne|How......Are we in the wrong?.......How could we......Dear God.|5
+EYE_RING1 9000 1000
+EYE_RING2 9000 1000
+EYE_RING3 9000 1000
+EYE_RING4 9000 1000
+THE_EYE 25000 3000
+
+Dog Pack|Just some stray dogs|4
+Dog1 600 80
+Dog2 600 80
+Dog3 600 80
+Dog4 600 80
+
+Corrupted Hunter|An unfortunate soul who was too eager to fight the corruption.|6
+Head 400 10
+Torso 700 20
+Left_Arm 350 100
+Right_Arm 250 50
+Left_Leg 300 15
+Right_Leg 300 15
+
+Organ Machination|A bunch of instruments stitched together and brought to life.|9
+Organ_Pipe1 150 60
+Organ_Pipe2 150 60
+Organ_Pipe3 150 60
+Organ_Pipe4 150 60
+Organ_Body 1000 30
+Drum1 400 80
+Drum2 400 80
+Drum3 400 80
+Drum4 400 80
+
+Reikogon|Corrupted elite, handle with extreme prejudice.|6
+Head 600 40
+Torso 1500 50
+Left_Arm 500 100
+Right_Arm 800 200
+Left_Hoof 650 70
+Right_Hoof 650 70
+
+Fog|Was it an apparition, or was there something?|8
+??? 200 0
+??? 200 10000
+??? 200 0
+??? 200 0
+??? 200 0
+??? 200 0
+??? 200 0
+??? 200 0
+
+Riot|A bunch of civilians thinking you are part of the corruptions work.|6
+Civilian1 300 40
+Civilian2 500 80
+Civilian3 100 10
+Civilian4 150 20
+Civilian5 700 120
+Civilian6 350 50
+
+Lamenter|A snake-like entity brought by the corruption, put it out of its misery.|5
+Head 200 30
+Torso 700 40
+Left_Arm 400 75
+Right_Arm 400 75
+Tail 1200 300
+
+Soul|Some people who cannot rest yet remain to roam the lands until they find peace.|1
+Ectoplasm 1500 200
+
+Bear|A wild animal driven away from their home due to corruption. Very territorial.|6
+Head 600 100
+Torso 2000 80
+Left_Front_Leg 500 160
+Right_Front_Leg 500 160
+Left_Back_Leg 500 120
+Right_Back_Leg 500 120
+
+Daemon|KILL IT WITH FIRE, SEND IT BACK|9
+Head 400 70
+Torso 1000 50
+Left_Arm 450 100
+Right_Arm 450 100
+Left_Wing 250 40
+Right_Wing 250 40
+Left_Back_Leg 550 80
+Right_Back_Leg 550 80
+Tail 100 125
+
+Herxen|A corrupted poltergeist, a soul that was imbued with corruption.|4
+Eye 500 30
+Left_Arm 750 90
+Right_Arm 750 90
+Torso 650 50
+
+Void|A entity made of noth......why do i get a feeling of deja vu?|1
+Void 2800 75
+
+Marked One|A renowned hunter that gave in to corruption. Such a waste of potential|6
+Head 300 5
+Torso 1500 20
+Left_Arm 300 60
+Right_Arm 500 100
+Left_Leg 425 40
+Right_Leg 425 40
+
+Xerxes|Leader of the corruption, the biggest of the worst|6
+Head 1000 150
+Torso 5000 200
+Left_Arm 2500 400
+Right_Arm 2500 400
+Left_Leg 3250 175
+Right_Leg 3250 175
+
+Memento Mori|There is no escaping of death, you cannot win against death, you were unlucky|7
+Head 5000 90000000
+Torso 10000 90000000
+Left_Arm 7500 90000000
+Right_Arm 7500 90000000
+Left_Leg 9000 90000000
+Right_Leg 9000 90000000
+Scythe 6000 90000000
+
+Wendigo|I thought this entity was a myth, I guess I was wrong.|7
+Antlers 750 200
+Head 500 40
+Torso 1000 65
+Left_Arm 500 50
+Right_Arm 500 50
+Left_Hoof 850 75
+Right_Hoof 850 75
+
+Egg|An unhatched opponent, you got very lucky|1
+Shell 40 0

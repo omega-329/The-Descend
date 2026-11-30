@@ -1,10 +1,41 @@
-weapon, 80, 45,  For those who want up close and personal, Streetsweep
-weapon, 100, 20, Good for removing heads, HeadCleaver
-weapon, 200, 99, KILL_EM_ALL, KILLJOY
-weapon, 60, 20, A dagger for those who enjoy certainty, Spinarete
-flask, 0, 33, 0, RedFlask, A strange red liquid that when drank it give vitality to the user, 3
-flask, -100, 0, 0, BrownVial, A flask that contains a highly volatile liquid can remove limbs., 1
-armor, 30, LeatherArmor, Provides minimal protection find a replacement fast
-armor, 80, SteelArmor, A armor set forged with great care should reduce a good amount of damage
-armor, 50, ThugArmor, Modern leather armor not that bad not that great
+weapon, 80, 1, For those who want up close and personal., StreetSweep
+weapon, 100, 2, Good for removing heads., HeadCleaver
+weapon, 200, 10, KILL EM ALL, KILLJOY
+weapon, 60, 0, A dagger for those who enjoy certainty., Spinarete
+weapon, 1000, 30, Crossbow infused with corruption should destroy anything in its path., SureShot
+weapon, 500, 10, A tool turned weapon who knew a hybrid could be this efficient., Scythe
+weapon, 20000, 75, All you need is one shot., EndBringer
+weapon, 200, 10, Good for splitting limbs., Axe
+weapon, 750, 50, Decent weapon if you can backstab the opponent properly., HiddenBlade
+weapon, 300, 15, The good old mechanized bow., Crossbow
+weapon, 150, 5, The classic sword can never go wrong., Sword
+weapon, 450, 20, Watch out for the rebounce., Flail
+weapon, 300, 15, The blunt on a stick., Mace
+weapon, 3500, 50, The sickle of champions., SoulReap
+weapon, 850, 25, The sword of the heavens., DreamShredder
+weapon, 400, 15, A book that totally is not related to a movie., Necroner
+weapon, 1200, 40, A book that contains ancient spells for destruction., Tome
+weapon, 650, 10, An eficient spell at rending enemies to dust., Thunderbolt
+
+flask, 0, 75, 0, RedFlask, A strange red liquid that when drank it give vitality to the user.
+flask, 250, 0, 0, BrownVial, A flask that contains a highly volatile liquid can remove limbs.
+flask, 0, 0, 20, BlueFlask, A blue liquid that when drank it enhances the users equipment.
+flask, 0, 100000, 0, GodBlood, A flask that will fully heal the user.
+flask, 1000, 0, 0, Bomb, A volatile consumable mind the radius.
+flask, 5000, 0, 0, RDX, An otherworldly component that is highly explosive.
+flask, 0, 200, 200, StoneKin, A highly prized drink that makes the user invincible.
+
+armor, 30, LeatherArmor, Provides minimal protection.
+armor, 80, SteelArmor, A armor set forged with great care should reduce a good amount of damage.
+armor, 50, ThugArmor, Modern leather armor not that bad not that great.
 armor, 10, Cloth, There is no way you will get any good protection with this.
+armor, 95, HeavenSent, The armor of the angels will take good care of you.
+armor, 40, Chainmail, The basic armor of the soldiers.
+armor, 2, Cigar, The only protection you will get from this is an eased mind.
+armor, 25, RockArmor, Heavy as hell and inefficient.
+armor, 60, RavagerArmor, Corrupted armor of the elites use with caution.
+armor, 70, KevlarArmor, A armor not of this world.
+armor, 20, AssassinArmor, Cheap leather but very light.
+armor, 0, Leaf, The leaf of humanity which is worth nothing.
+armor, 7, TarnishedArmor, This armor has been used to its fullest.
+armor, 90, HellmadeArmor, The armor of the demons will devour you.

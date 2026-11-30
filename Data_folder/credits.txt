@@ -1,0 +1,15 @@
+Sprites
+
+    Generic Hunter sprite ---- PNGWing
+    Enemy Sprites ---- PNGWing, Pixabay, AI
+    Generic Enemy sprite ---- Mandela Catalogue - Alex Kister
+    Player sprite ---- Fear Assessment - Alexander Wiseman
+
+SFX
+
+    Enemy defeat jingle ---- HELP_TAlE Omega Flowey
+    Main Menu OST ---- Funerama
+    Enemy encounter OST ---- Incredibox - Yubin Niiku 2
+    Buttons SFX ---- Lomando
+    Defeat SFX ---- Graveyard Shift at Freddy's
+    Victory SFX ---- Degroot Keep - Team fortress 2

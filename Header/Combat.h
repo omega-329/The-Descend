@@ -13,6 +13,7 @@ class Combat
 public:
 
     Combat(std::vector<Character>& party, Enemies enemy);
+    ~Combat();
 
     bool isPlayerTurn() const;
     int getCurrentCharacterIndex() const;
@@ -37,7 +38,10 @@ private:
     std::string combatLog;
     std::mt19937 gen;
 
-    int getRandomLivingLimb(Entity& e);
+    int getRandomIntactLimb(Entity& e);
+
+    // A bomb-style flask hits one random still-attached enemy limb.
+    std::string damageEnemyWithFlask(float dmg);
 
     template<typename T>
     int getRandomLivingEntity(std::vector<T>& list);

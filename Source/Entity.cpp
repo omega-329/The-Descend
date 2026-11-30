@@ -3,9 +3,6 @@
 
 namespace
 {
-    // Lives as long as the program, so a sprite pointing at it can never dangle.
-    // Data-only entities (the ones from EntityLoader) never draw their sprite,
-    // but sf::Sprite has no default constructor, so it still needs a texture.
     const sf::Texture& blankTexture()
     {
         static const sf::Texture blank;

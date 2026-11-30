@@ -13,6 +13,7 @@ public:
     [[nodiscard]] bool getLock() const;
     void setLock();
     [[nodiscard]] std::string getName() const;
+    [[nodiscard]] std::string getDescription() const;
     [[nodiscard]] int getQuantity() const;
     void setQuantity(int q);
     void decreaseQuantity();

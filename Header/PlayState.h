@@ -8,6 +8,7 @@
 #include "GameState.h"
 #include "Player.h"
 #include "EnemyEntity.h"
+#include <SFML/Audio/Music.hpp>
 #include <iostream>
 #include <random>
 #include <vector>
@@ -30,6 +31,10 @@ private:
     std::vector<EnemyEntity> enemiess;
     sf::Texture genericEnemyTexture, genericHunterTexture;
     std::map<std::string, sf::Texture> battleTextures;
+    std::map<std::string, sf::Texture> hunterTextures;
     std::mt19937 rng;
+
+    sf::Music huntMusic;
+    sf::Music encounterSfx;
 };
 #endif //OOP_PLAYSTATE_H

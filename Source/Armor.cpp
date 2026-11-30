@@ -17,6 +17,10 @@ void armor::setEquiped()
 {
     isEquiped=!isEquiped;
 }
+float armor::getDamageReduction() const
+{
+    return dmgRed;
+}
 float armor::interact ()
 {
     return dmgRed;

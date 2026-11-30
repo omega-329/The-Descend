@@ -1,6 +1,7 @@
 #include "../Header/GameOverState.h"
 #include "../Header/Game.h"
 #include "../Header/PlayState.h"
+#include <iostream>
 
 GameOverState::GameOverState(Game& game)
     : game(game)
@@ -18,6 +19,11 @@ GameOverState::GameOverState(Game& game)
 
     quitText.setOrigin(quitText.getLocalBounds().getCenter());
     quitText.setPosition({600.f, 540.f});
+
+    if (!defeatSfx.openFromFile("../sfx/Party Defeat.mp3"))
+        std::cerr << "Could not load ../sfx/Party Defeat.mp3\n";
+    else
+        defeatSfx.play();
 }
 
 void GameOverState::update(float dt)
@@ -34,11 +40,17 @@ void GameOverState::handleEvent(const sf::Event& event)
     if (!key) return;
 
     if (key->code == sf::Keyboard::Key::Up || key->code == sf::Keyboard::Key::Down)
+    {
         menuIndex = 1 - menuIndex;
+        game.getUiSounds().button();
+    }
     else if (key->code == sf::Keyboard::Key::Escape)
         game.quit();
     else if (key->code == sf::Keyboard::Key::Enter || key->code == sf::Keyboard::Key::Space)
+    {
+        game.getUiSounds().select();
         confirmSelection();
+    }
 }
 
 void GameOverState::confirmSelection()

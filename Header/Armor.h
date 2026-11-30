@@ -15,6 +15,7 @@ public:
     void setArmor();
     [[nodiscard]] bool getEquiped() const;
     void setEquiped();
+    [[nodiscard]] float getDamageReduction() const;   // percent, 0..100
     float interact () override;
 };
 

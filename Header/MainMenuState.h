@@ -2,6 +2,7 @@
 #define OOP_MAINMENUSTATE_H
 
 #include "GameState.h"
+#include <SFML/Audio/Music.hpp>
 #include <string>
 #include <vector>
 
@@ -20,9 +21,12 @@ private:
     void confirmSelection();
 
     Game& game;
-    std::vector<std::string> options{"Begin the Hunt", "Marionettes", "Concede"};
+    std::vector<std::string> options{"Begin the Hunt", "Marionettes", "Credits", "Concede"};
     int menuIndex = 0;
     sf::Text title;
+    sf::Music music;
+    sf::Texture backgroundTexture;
+    sf::Sprite backgroundSprite{backgroundTexture};
 };
 
 
